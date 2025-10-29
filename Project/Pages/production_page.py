@@ -174,7 +174,7 @@ class ProductionPage(QWidget):
         file_frame.setLayout(file_layout)
         first_row_layout.addWidget(file_frame, 1)
 
-        # Right half: Buttons
+         # Right half: Buttons
         buttons_frame = QFrame()
         buttons_layout = QHBoxLayout(buttons_frame)
         buttons_layout.setContentsMargins(0, 0, 0, 0)
